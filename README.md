@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=MIS+Executive;Data+Analyst;Excel+%26+Power+BI+Specialist;SQL+%7C+Python+%7C+React+Developer" />
+</p>
 # 👋 Hi, I'm Alim Ali
 
 ## 💼 MIS Executive | Data Analyst | Excel Specialist
@@ -7,7 +10,13 @@
 ---
 
 ## 🚀 Skills & Technologies
+---
 
+## 🛠 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,react,nodejs,mongodb,bootstrap,github,vscode" />
+</p>
 ### 📈 Data Analytics
 - Advanced Excel
 - Pivot Tables
@@ -46,3 +55,16 @@ To build a strong career in Data Analytics, MIS Reporting, and Business Intellig
 ---
 
 ⭐ Always learning new technologies and improving analytical skills.
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=alimalianalytics&show_icons=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=alimalianalytics)
+
+---
+
+## 👀 Profile Views
+
+![](https://komarev.com/ghpvc/?username=alimalianalytics&color=blue)
