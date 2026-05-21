@@ -1,63 +1,81 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=MIS+Executive;Data+Analyst;Excel+%26+Power+BI+Specialist;SQL+%7C+Python+%7C+React+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=MIS+Executive;Data+Analyst;Excel+%26+Power+BI+Specialist;SQL+%7C+Python+%7C+Dashboard+Expert" />
 </p>
+
 # 👋 Hi, I'm Alim Ali
 
 ## 💼 MIS Executive | Data Analyst | Excel Specialist
 
-📊 Passionate about Data Analysis, Dashboard Creation, MIS Reporting, and Automation.
+📊 Passionate about Data Analysis, Dashboard Creation, MIS Reporting, KPI Tracking, and Business Insights.
 
 ---
 
-## 🚀 Skills & Technologies
----
+# 🚀 Skills & Technologies
 
-## 🛠 Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,react,nodejs,mongodb,bootstrap,github,vscode" />
-</p>
-### 📈 Data Analytics
+## 📈 Data Analytics
 - Advanced Excel
 - Pivot Tables
 - VLOOKUP / HLOOKUP
 - INDEX-MATCH
+- Conditional Formatting
 - KPI Reporting
 - Dashboard Creation
 - Data Cleaning
-- Power BI
+- Data Visualization
+- MIS Reporting
+
+## 🗄 Database & BI Tools
 - SQL
-- Python
+- Power BI
+- Google Sheets
+- Google Forms
 
-## 📂 Featured Projects
-
-### 📊 Excel Sales Dashboard
-Sales performance dashboard with KPI tracking and automated reporting.
-
-### 📈 Power BI Dashboard
-Interactive visualization dashboard for business insights and growth tracking.
-
-### 🤖 Python Data Analysis
-Data cleaning and analysis using Pandas, NumPy, and Matplotlib.
-
-## 📫 Contact Me
-
-📧 Email: alimali63966@gmail.com
-
-🌍 Location: Delhi- 110062, India
+## 🐍 Python Libraries
+- Pandas
+- NumPy
+- Matplotlib
 
 ---
 
-## 🎯 Career Objective
+# 🛠 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,github,vscode" />
+</p>
+
+---
+
+# 📂 Featured Projects
+
+## 📊 Excel Sales Dashboard
+Sales performance dashboard with KPI tracking and automated reporting.
+
+## 📈 Power BI Business Dashboard
+Interactive dashboard for sales trends, business growth, and management reporting.
+
+## 🐍 Python Data Analysis
+Data cleaning and analysis using Pandas, NumPy, and Matplotlib.
+
+## 🗄 SQL Data Analysis Project
+SQL queries for sales analysis, KPI tracking, and business reporting.
+
+---
+
+# 📫 Contact Me
+
+📧 Email: alimali63966@gmail.com
+
+🌍 Location: Bareilly, Uttar Pradesh, India
+
+---
+
+# 🎯 Career Objective
 
 To build a strong career in Data Analytics, MIS Reporting, and Business Intelligence by creating impactful dashboards and data-driven solutions.
 
 ---
 
-⭐ Always learning new technologies and improving analytical skills.
----
-
-## 📊 GitHub Stats
+# 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=alimalianalytics&show_icons=true)
 
@@ -65,6 +83,6 @@ To build a strong career in Data Analytics, MIS Reporting, and Business Intellig
 
 ---
 
-## 👀 Profile Views
+# 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=alimalianalytics&color=blue)
