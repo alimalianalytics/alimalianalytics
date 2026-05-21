@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi, I'm Alim Ali
 
-<!--
-**alimalianalytics/alimalianalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💼 MIS Executive | Data Analyst | Excel Specialist
 
-Here are some ideas to get you started:
+📊 Passionate about Data Analysis, Dashboard Creation, MIS Reporting, and Automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Skills & Technologies
+
+### 📈 Data Analytics
+- Advanced Excel
+- Pivot Tables
+- VLOOKUP / HLOOKUP
+- INDEX-MATCH
+- KPI Reporting
+- Dashboard Creation
+- Data Cleaning
+- Power BI
+- SQL
+- Python
+
+## 📂 Featured Projects
+
+### 📊 Excel Sales Dashboard
+Sales performance dashboard with KPI tracking and automated reporting.
+
+### 📈 Power BI Dashboard
+Interactive visualization dashboard for business insights and growth tracking.
+
+### 🤖 Python Data Analysis
+Data cleaning and analysis using Pandas, NumPy, and Matplotlib.
+
+## 📫 Contact Me
+
+📧 Email: alimali63966@gmail.com
+
+🌍 Location: Delhi- 110062, India
+
+---
+
+## 🎯 Career Objective
+
+To build a strong career in Data Analytics, MIS Reporting, and Business Intelligence by creating impactful dashboards and data-driven solutions.
+
+---
+
+⭐ Always learning new technologies and improving analytical skills.
